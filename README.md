@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=160&section=header&text=Ayoub%20El%20Amrani&fontSize=42&fontColor=fff&animation=fadeIn" width="100%" />
 
-### Full Stack Developer &nbsp;·&nbsp; AI & ML Enthusiast &nbsp;·&nbsp; Morocco 🇲🇦
+### Full Stack Developer &nbsp;·&nbsp; AI & ML Enthusiast &nbsp;·&nbsp;
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-elamrani-059120317/)
 [![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/cheezy._.11)
@@ -13,11 +13,10 @@
 
 ### 👨‍💻 About Me
 
-- 🤖 Passionate about **AI & Machine Learning** — from model training to production deployment
-- 🚀 Building scalable web apps from frontend to infrastructure
-- 🧠 Exploring **LLMs**, **RAG pipelines**, **Computer Vision**, and **MLOps**
-- 💬 Ask me about **Node.js**, **React**, **Python**, **PyTorch**, or system design
-- ⚡ I believe great software is fast, tested, and readable — and great AI is responsible and reproducible
+-    Passionate about **AI & Machine Learning**
+-    Exploring **LLMs**, **RAG pipelines**, **Computer Vision**, and **MLOps**
+-    Ask me about **Node.js**, **React**, **Python**, **PyTorch**, or system design
+-    I believe great software is fast, tested, and readable and great AI is responsible and reproducible
 
 ---
 
