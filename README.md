@@ -49,10 +49,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AyoubElam&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&border_radius=8&hide_border=true" width="49%" />
 <img src="https://streak-stats.demolab.com/?user=AyoubElam&theme=tokyonight&border_radius=8&hide_border=true" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubElam&layout=compact&langs_count=8&count_private=true&theme=tokyonight&border_radius=8&hide_border=true&card_width=860" width="98%" />
+
 
 </div>
 
