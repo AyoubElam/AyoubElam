@@ -89,28 +89,12 @@ const ayoub = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AyoubElam&show_icons=true&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&icon_color=8a6ff0&border_color=2d1f5e&border_radius=12&include_all_commits=true&rank_icon=github&show=reviews,discussions_started,prs_merged,prs_merged_percentage" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AyoubElam&background=0a0a1a&ring=9b72ff&fire=c8b4ff&currStreakLabel=9b72ff&sideNums=c8b4ff&currStreakNum=8a6ff0&sideLabels=9b72ff&dates=7a5fcc&border=2d1f5e&border_radius=12" width="49%" alt="Streak Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=AyoubElam&show_icons=true&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&icon_color=8a6ff0&border_color=2d1f5e&border_radius=12&include_all_commits=true&rank_icon=github" width="49%" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=AyoubElam&background=0a0a1a&ring=9b72ff&fire=c8b4ff&currStreakLabel=9b72ff&sideNums=c8b4ff&currStreakNum=8a6ff0&sideLabels=9b72ff&dates=7a5fcc&border=2d1f5e&border_radius=12" width="49%" alt="Streak Stats" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubElam&layout=compact&langs_count=10&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&border_color=2d1f5e&border_radius=12&card_width=420" alt="Top Languages" />
-
-<br/>
-
-### 🏆 Achievement Vault
-
-<img src="https://github-profile-trophy.vercel.app/?username=AyoubElam&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" width="100%" alt="Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Map
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoubElam&bg_color=0a0a1a&color=c8b4ff&line=9b72ff&point=8a6ff0&area=true&area_color=2d1f5e&hide_border=false&border_color=2d1f5e&title_color=9b72ff&custom_title=Ayoub%27s%20Contribution%20Timeline&radius=8" width="98%" alt="Activity Graph" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubElam&layout=donut&langs_count=8&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&border_color=2d1f5e&border_radius=12" alt="Top Languages" />
 
 </div>
 
