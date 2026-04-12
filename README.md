@@ -89,26 +89,12 @@ const ayoub = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AyoubElam&show_icons=true&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&icon_color=8a6ff0&border_color=2d1f5e&border_radius=12&include_all_commits=true&rank_icon=github" width="49%" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=AyoubElam&background=0a0a1a&ring=9b72ff&fire=c8b4ff&currStreakLabel=9b72ff&sideNums=c8b4ff&currStreakNum=8a6ff0&sideLabels=9b72ff&dates=7a5fcc&border=2d1f5e&border_radius=12" width="49%" alt="Streak Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=AyoubElam&show_icons=true&count_private=true&hide_border=false&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&icon_color=8a6ff0&border_color=2d1f5e&border_radius=12&include_all_commits=true&rank_icon=github" width="49%" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=AyoubElam&hide_border=false&background=0a0a1a&ring=9b72ff&fire=c8b4ff&currStreakLabel=9b72ff&sideNums=c8b4ff&currStreakNum=8a6ff0&sideLabels=9b72ff&dates=7a5fcc&border=2d1f5e&border_radius=12" width="49%" alt="Streak Stats" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubElam&layout=donut&langs_count=8&count_private=true&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&border_color=2d1f5e&border_radius=12" alt="Top Languages" />
-
-</div>
-
----
-
-## 🐍 Commit Snake
-
-<div align="center">
-
-> ⚙️ **Setup required:** Add the [snk GitHub Action](https://github.com/Platane/snk) to your repo and uncomment the line below.
-
-<!-- <img src="https://raw.githubusercontent.com/AyoubElam/AyoubElam/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" /> -->
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation fallback" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubElam&layout=compact&langs_count=8&count_private=true&hide_border=false&bg_color=0a0a1a&title_color=9b72ff&text_color=c8b4ff&border_color=2d1f5e&border_radius=12&card_width=860" width="98%" alt="Top Languages" />
 
 </div>
 
