@@ -1,12 +1,11 @@
 <div align="center">
 
-# AY OUB EL AMRANI
+# AYOUB ELAMRANI
 
-**Full-Stack Developer · AI & ML Enthusiast**
+**Data engineer · AI & ML Enthusiast**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-elamrani-059120317/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AyoubElam)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/cheezy._.11)
 
 </div>
 
