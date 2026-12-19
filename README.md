@@ -14,7 +14,6 @@
 
 <div align="center">
 
-<img src="assets/tech-stack.svg" width="100%" alt="tech-stack.yaml" />
 
 </div>
 
