@@ -12,11 +12,6 @@
 
 ## Tech Stack
 
-<div align="center">
-
-
-</div>
-
 <h3 align="center">Data &amp; Pipelines</h3>
 
 <table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/><br/><sub>Python</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apacheairflow" height="48" alt="Airflow"/><br/><sub>Airflow</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachekafka/8A8378" height="48" alt="Kafka"/><br/><sub>Kafka</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB"/><br/><sub>MongoDB</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"/><br/><sub>MySQL</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis"/><br/><sub>Redis</sub></td></tr></table>
