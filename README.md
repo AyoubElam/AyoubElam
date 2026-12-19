@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A120B,45:7C2D12,100:F59E0B&height=230&section=header&text=AYOUB%20ELAMRANI&fontSize=46&fontColor=FFF7ED&animation=fadeIn&fontAlignY=36&desc=Data%20Engineering%20%C2%B7%20SQL%20%C2%B7%20Python%20%C2%B7%20Linux&descAlignY=56&descSize=17" width="100%" alt="Ayoub Elamrani — Data Engineering" />
+# Ayoub Elamrani
+
+Data Engineering · SQL · Python · Linux
 
 **Pipelines that don't page you at 3am. SQL that explains itself. Linux all the way down.**
 
@@ -12,52 +14,46 @@
 
 ---
 
-I'm a developer turning toward **data engineering** the deliberate way: foundations first
-(how data is generated, stored, ingested, transformed and served), then SQL mastery,
-then pipelines, orchestration and streaming. No skipping steps — every phase gets a repo.
+<h2 align="center">Data engineering toolbox</h2>
 
----
+<p align="center"><strong>Languages — Python · SQL · Bash</strong></p>
 
-## 🧰 Data engineering toolbox
-
-**Languages** — Python · SQL · Bash
-
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,bash" alt="Python, Bash" />
 </p>
 
-**Databases** — PostgreSQL · MySQL · MongoDB · Redis
+<p align="center"><strong>Databases — PostgreSQL · MySQL · MongoDB · Redis</strong></p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" />
 </p>
 
-**Libraries** — pandas · NumPy
+<p align="center"><strong>Libraries — pandas · NumPy</strong></p>
 
-<p>
-  <img src="https://cdn.simpleicons.org/pandas" alt="pandas" height="42" />
-  <img src="https://cdn.simpleicons.org/numpy" alt="NumPy" height="42" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/pandas/E70488" alt="pandas" height="42" />
+  <img src="https://cdn.simpleicons.org/numpy/4DABCF" alt="NumPy" height="42" />
 </p>
 
-**Infra & quality** — Docker · Git · Linux · pytest · GitHub Actions
+<p align="center"><strong>Infra &amp; quality — Docker · Git · Linux · pytest · GitHub Actions</strong></p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,linux" alt="Docker, Git, Linux" />
   <img src="https://cdn.simpleicons.org/pytest" alt="pytest" height="42" />
   <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
 </p>
 
-**Cloud** — AWS · Google Cloud
+<p align="center"><strong>Cloud — AWS · Google Cloud</strong></p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS, Google Cloud" />
 </p>
 
-### Exploring next
+<h3 align="center">Exploring next</h3>
 
-Airflow · dbt · DuckDB · Kafka · Spark
+<p align="center">Airflow · dbt · DuckDB · Kafka · Spark</p>
 
-<p>
+<p align="center">
   <img src="https://cdn.simpleicons.org/apacheairflow" alt="Airflow" height="42" />
   <img src="https://cdn.simpleicons.org/dbt" alt="dbt" height="42" />
   <img src="https://cdn.simpleicons.org/duckdb" alt="DuckDB" height="42" />
@@ -65,36 +61,32 @@ Airflow · dbt · DuckDB · Kafka · Spark
   <img src="https://cdn.simpleicons.org/apachespark" alt="Spark" height="42" />
 </p>
 
-*Also curious about: Polars, ClickHouse, Snowflake — and data-quality tooling like Great Expectations once dbt is in.*
+<p align="center"><em>Also curious about: Polars, ClickHouse, Snowflake — and data-quality tooling like Great Expectations once dbt is in.</em></p>
 
-### Full-stack on the side
+<h3 align="center">Full-stack on the side</h3>
 
-TypeScript · Next.js · React · Tailwind CSS · FastAPI
+<p align="center">TypeScript · Next.js · React · Tailwind CSS · FastAPI</p>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=typescript,nextjs,react,tailwind,fastapi" alt="TypeScript, Next.js, React, Tailwind CSS, FastAPI" />
 </p>
 
 ---
 
-## 🐧 Linux is home
+<h2 align="center">Linux is home</h2>
 
-Debian · CachyOS · Neovim · tmux · systemd · cron · awk/sed · Makefile
+<p align="center">Debian · CachyOS · Neovim · tmux · systemd · cron · awk/sed · Makefile</p>
 
-<div align="center">
-
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=debian" alt="Debian" />
   <img src="https://cdn.simpleicons.org/cachyos" alt="CachyOS" height="42" />
   <img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" />
   <img src="https://cdn.simpleicons.org/tmux" alt="tmux" height="42" />
 </p>
 
-</div>
-
 ---
 
-## 📈 GitHub in numbers
+<h2 align="center">GitHub in numbers</h2>
 
 <div align="center">
 
@@ -116,7 +108,5 @@ Debian · CachyOS · Neovim · tmux · systemd · cron · awk/sed · Makefile
 **Let's build pipelines worth trusting.**
 
 [LinkedIn](https://www.linkedin.com/in/ayoub-elamrani-059120317/) · [GitHub](https://github.com/AyoubElam)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,55:7C2D12,100:1A120B&height=110&section=footer" width="100%" alt="" />
 
 </div>
