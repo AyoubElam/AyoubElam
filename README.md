@@ -1,8 +1,6 @@
 <div align="center">
 
-# Ayoub Elamrani
-
-Data Engineering · SQL · Python · Linux
+<img src="assets/header.svg" width="100%" alt="Ayoub Elamrani — Data Engineering Student" />
 
 **Pipelines that don't page you at 3am. SQL that explains itself. Linux all the way down.**
 
@@ -12,32 +10,23 @@ Data Engineering · SQL · Python · Linux
 
 </div>
 
----
+## Tech Stack
 
-<h2 align="center">Toolbox</h2>
+<div align="center">
 
-<p align="center">Python · PostgreSQL · Docker · Linux · Airflow · Kafka · pytest · GitHub Actions</p>
+<img src="assets/tech-stack.svg" width="100%" alt="tech-stack.yaml" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,docker,linux" alt="Python, PostgreSQL, Docker, Linux" />
-  <img src="https://cdn.simpleicons.org/apacheairflow" alt="Airflow" height="42" />
-  <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" alt="Kafka" height="42" />
-  <img src="https://cdn.simpleicons.org/pytest" alt="pytest" height="42" />
-  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
-</p>
+</div>
 
-<p align="center">Libraries: pandas · NumPy &nbsp;|&nbsp; Cloud: AWS · Google Cloud &nbsp;|&nbsp; Also: SQL · Bash · Git · MySQL · MongoDB · Redis</p>
+<h3 align="center">Data &amp; Pipelines</h3>
 
-<h3 align="center">Exploring next</h3>
+<table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/><br/><sub>Python</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apacheairflow" height="48" alt="Airflow"/><br/><sub>Airflow</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachekafka/8A8378" height="48" alt="Kafka"/><br/><sub>Kafka</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Spark"/><br/><sub>Spark</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/duckdb" height="48" alt="DuckDB"/><br/><sub>DuckDB</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"/><br/><sub>MySQL</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis"/><br/><sub>Redis</sub></td></tr></table>
 
-<p align="center">DuckDB · Spark</p>
+<h3 align="center">Infra &amp; Tools</h3>
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/duckdb" alt="DuckDB" height="42" />
-  <img src="https://cdn.simpleicons.org/apachespark" alt="Spark" height="42" />
-</p>
+<table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker"/><br/><sub>Docker</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"/><br/><sub>Linux</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/><br/><sub>Git</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions"/><br/><sub>GitHub Actions</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/pytest" height="48" alt="pytest"/><br/><sub>pytest</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"/><br/><sub>Bash</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=neovim" height="48" alt="Neovim"/><br/><sub>Neovim</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/E70488" height="48" alt="pandas"/><br/><sub>pandas</sub></td></tr></table>
 
-<p align="center"><em>Also curious about: Polars, ClickHouse, Snowflake.</em></p>
+<p align="center">Libraries: pandas · NumPy &nbsp;|&nbsp; Cloud: AWS · Google Cloud &nbsp;|&nbsp; Exploring next: DuckDB · Spark</p>
 
 <p align="center">Full-stack on the side: TypeScript · Next.js · React · Tailwind CSS · FastAPI</p>
 
