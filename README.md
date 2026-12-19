@@ -103,15 +103,6 @@ flowchart LR
 
 ---
 
-### Other builds
-
-- 🕸️ **[Books-to-Scrape](https://github.com/AyoubElam/Books-to-Scrape-Web-Scraping-Project-Python-Requests-BeautifulSoup-)** — Python scraping pipeline (Requests + BeautifulSoup) → clean CSV dataset
-- 🤝 **7asana | حسنة** — solidarity platform matching donors with new-home beneficiaries (Next.js · Express · MySQL)
-- 🎫 **[Internal Ticket Management](https://github.com/AyoubElam/internal-ticket-management-system)** — role-based IT ticketing with real-time notifications
-- ⚙️ **[Dotfiles](https://github.com/AyoubElam/Dotfiles)** — my Linux environment, versioned
-
----
-
 ## 📈 GitHub in numbers
 
 <div align="center">
