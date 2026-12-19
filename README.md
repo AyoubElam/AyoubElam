@@ -50,7 +50,7 @@ flowchart LR
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
@@ -79,7 +79,7 @@ flowchart LR
 ### Also in the workshop
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,git,github,githubactions,aws,gcp,fastapi,typescript,nextjs,react,tailwind&perline=9" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=githubactions,aws,gcp,fastapi,typescript,nextjs,react,tailwind&perline=8" alt="Tech stack icons" />
 </p>
 
 ---
@@ -97,20 +97,11 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=debian,arch,linux,bash,neovim,vscode,docker,git,github&perline=9" alt="Linux setup icons" />
+<img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
 
 </div>
 
 ---
-
-| Phase | Project | What it proves |
-| :---: | :--- | :--- |
-| `00` | **de-00-foundations** | Data lifecycle, distributed basics (replication vs. partitioning), Postgres 16 in Docker, Python connectivity |
-| `01` | **de-01-sql** | SQL mastery on a real dataset — aggregations, joins, CTEs, window functions, data-quality checks |
-| `02` | *Python pipelines* | Ingestion scripts, APIs, files → warehouse, scheduled jobs |
-| `03` | *Orchestration & transform* | Airflow + dbt, tested models, documented lineage |
-| `04` | *Streaming & scale* | Kafka, Spark, partitioning at scale |
-| `05` | *Cloud warehouse* | A full end-to-end platform, served to analytics |
 
 ### Other builds
 
