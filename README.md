@@ -29,17 +29,9 @@
 
 <table align="center"><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/E70488" height="48" alt="pandas"/><br/><sub>pandas</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4DABCF" height="48" alt="NumPy"/><br/><sub>NumPy</sub></td></tr></table>
 
-<h3 align="center">Cloud</h3>
-
-<table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"/><br/><sub>AWS</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=gcp" height="48" alt="Google Cloud"/><br/><sub>Google Cloud</sub></td></tr></table>
-
 <h3 align="center">Exploring next</h3>
 
 <table align="center"><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/duckdb" height="48" alt="DuckDB"/><br/><sub>DuckDB</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Spark"/><br/><sub>Spark</sub></td></tr></table>
-
-<h3 align="center">Full-stack on the side</h3>
-
-<table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=typescript" height="48" alt="TypeScript"/><br/><sub>TypeScript</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js"/><br/><sub>Next.js</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" height="48" alt="React"/><br/><sub>React</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="Tailwind CSS"/><br/><sub>Tailwind CSS</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI"/><br/><sub>FastAPI</sub></td></tr></table>
 
 ---
 
