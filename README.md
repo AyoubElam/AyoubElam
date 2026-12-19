@@ -20,13 +20,9 @@
 
 <table align="center"><tr><td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker"/><br/><sub>Docker</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"/><br/><sub>Linux</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/><br/><sub>Git</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions"/><br/><sub>GitHub Actions</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/pytest" height="48" alt="pytest"/><br/><sub>pytest</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"/><br/><sub>Bash</sub></td><td align="center" width="110"><img src="https://skillicons.dev/icons?i=neovim" height="48" alt="Neovim"/><br/><sub>Neovim</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/tmux" height="48" alt="tmux"/><br/><sub>tmux</sub></td></tr></table>
 
-<h3 align="center">Libraries</h3>
+<h3 align="center">Libraries &amp; Exploring next</h3>
 
-<table align="center"><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/E70488" height="48" alt="pandas"/><br/><sub>pandas</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4DABCF" height="48" alt="NumPy"/><br/><sub>NumPy</sub></td></tr></table>
-
-<h3 align="center">Exploring next</h3>
-
-<table align="center"><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/duckdb" height="48" alt="DuckDB"/><br/><sub>DuckDB</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Spark"/><br/><sub>Spark</sub></td></tr></table>
+<table align="center"><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/E70488" height="48" alt="pandas"/><br/><sub>pandas</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4DABCF" height="48" alt="NumPy"/><br/><sub>NumPy</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/duckdb" height="48" alt="DuckDB"/><br/><sub>DuckDB</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/apachespark" height="48" alt="Spark"/><br/><sub>Spark</sub></td></tr></table>
 
 ---
 
