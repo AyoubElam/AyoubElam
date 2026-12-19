@@ -22,29 +22,48 @@ then pipelines, orchestration and streaming. No skipping steps — every phase g
 
 **Languages** — Python · SQL · Bash
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=python,bash" alt="Python, Bash" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash" alt="Python, Bash" />
+</p>
 
 **Databases** — PostgreSQL · MySQL · MongoDB · Redis
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" />
+</p>
 
 **Libraries** — pandas · NumPy
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy" alt="pandas, NumPy" /></p>
+<p>
+  <img src="https://cdn.simpleicons.org/pandas" alt="pandas" height="42" />
+  <img src="https://cdn.simpleicons.org/numpy" alt="NumPy" height="42" />
+</p>
 
 **Infra & quality** — Docker · Git · Linux · pytest · GitHub Actions
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=docker,git,linux,pytest,githubactions" alt="Docker, Git, Linux, pytest, GitHub Actions" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,linux" alt="Docker, Git, Linux" />
+  <img src="https://cdn.simpleicons.org/pytest" alt="pytest" height="42" />
+  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" />
+</p>
 
 **Cloud** — AWS · Google Cloud
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp" alt="AWS, Google Cloud" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS, Google Cloud" />
+</p>
 
 ### Exploring next
 
 Airflow · dbt · DuckDB · Kafka · Spark
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=airflow,dbtlabs,duckdb,kafka,spark" alt="Airflow, dbt, DuckDB, Kafka, Spark" /></p>
+<p>
+  <img src="https://cdn.simpleicons.org/apacheairflow" alt="Airflow" height="42" />
+  <img src="https://cdn.simpleicons.org/dbt" alt="dbt" height="42" />
+  <img src="https://cdn.simpleicons.org/duckdb" alt="DuckDB" height="42" />
+  <img src="https://skillicons.dev/icons?i=kafka" alt="Kafka" />
+  <img src="https://cdn.simpleicons.org/apachespark" alt="Spark" height="42" />
+</p>
 
 *Also curious about: Polars, ClickHouse, Snowflake — and data-quality tooling like Great Expectations once dbt is in.*
 
@@ -52,7 +71,9 @@ Airflow · dbt · DuckDB · Kafka · Spark
 
 TypeScript · Next.js · React · Tailwind CSS · FastAPI
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=typescript,nextjs,react,tailwindcss,fastapi" alt="TypeScript, Next.js, React, Tailwind CSS, FastAPI" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,nextjs,react,tailwind,fastapi" alt="TypeScript, Next.js, React, Tailwind CSS, FastAPI" />
+</p>
 
 ---
 
@@ -62,7 +83,12 @@ Debian · CachyOS · Neovim · tmux · systemd · cron · awk/sed · Makefile
 
 <div align="center">
 
-<p><img src="https://go-skill-icons.vercel.app/api/icons?i=debian,cachyos,neovim,tmux,systemd" alt="Debian, CachyOS, Neovim, tmux, systemd" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=debian" alt="Debian" />
+  <img src="https://cdn.simpleicons.org/cachyos" alt="CachyOS" height="42" />
+  <img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" />
+  <img src="https://cdn.simpleicons.org/tmux" alt="tmux" height="42" />
+</p>
 
 </div>
 
