@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A120B,45:7C2D12,100:F59E0B&height=230&section=header&text=AYOUB%20ELAMRANI&fontSize=46&fontColor=FFF7ED&animation=fadeIn&fontAlignY=36&desc=Data%20Engineering%20%C2%B7%20SQL%20%C2%B7%20Python%20%C2%B7%20Linux&descAlignY=56&descSize=17" width="100%" alt="Ayoub Elamrani — Data Engineering" />
 
-**I build data systems from the ground up — clean pipelines, solid SQL, and Linux-first tooling.**
+**Pipelines that don't page you at 3am. SQL that explains itself. Linux all the way down.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-elamrani-059120317/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyoubElam)
@@ -12,35 +12,9 @@
 
 ---
 
-## `whoami`
-
-```yaml
-name:        Ayoub Elamrani
-focus:       Data Engineering
-building:    SQL-first pipelines on PostgreSQL + Python + Docker
-learning:    orchestration, streaming, warehouses — one phase at a time
-os:          Debian · CachyOS · Linux everywhere
-philosophy:  understand it from first principles, then automate it
-```
-
 I'm a developer turning toward **data engineering** the deliberate way: foundations first
 (how data is generated, stored, ingested, transformed and served), then SQL mastery,
 then pipelines, orchestration and streaming. No skipping steps — every phase gets a repo.
-
----
-
-## The pipeline mindset
-
-```mermaid
-flowchart LR
-    A["⚙️ Generate<br/>apps · APIs · events"] --> B["📥 Ingest<br/>batch · streaming"]
-    B --> C["🗄️ Store<br/>PostgreSQL · warehouse"]
-    C --> D["🔁 Transform<br/>SQL · dbt · Python"]
-    D --> E["📊 Serve<br/>analytics · ML · apps"]
-```
-
-> Replication vs. partitioning, batch vs. streaming, OLTP vs. OLAP — I document the
-> *why* behind every tool before I add it to the stack.
 
 ---
 
