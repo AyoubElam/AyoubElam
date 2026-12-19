@@ -101,12 +101,7 @@ flowchart LR
 
 </div>
 
-Stable **Debian** when I want rock-solid, **CachyOS** when I want speed.
-Terminal-first, dotfiles versioned, everything reproducible.
-
 ---
-
-## 🚀 The data engineering series
 
 | Phase | Project | What it proves |
 | :---: | :--- | :--- |
