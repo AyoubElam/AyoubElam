@@ -26,12 +26,6 @@
 
 ---
 
-<h2 align="center">Linux is home</h2>
-
-<p align="center">Debian · CachyOS · Kali — Neovim, tmux, systemd, cron, awk/sed, Makefile</p>
-
----
-
 <h2 align="center">GitHub in numbers</h2>
 
 <div align="center">
